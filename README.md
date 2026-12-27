@@ -1,8 +1,8 @@
 # Zippto Night Owl: are late-night orders making or losing money?
 
-**Answer:** losing. -₹21.52 per night order since launch. See [REPORT.md](REPORT.md).
+Answer: losing. -₹21.52 per night order since launch. See [REPORT.md](REPORT.md).
 
-**Live dashboard:** _add your Streamlit link here_
+Live dashboard: [Open Zippto Night Owl Dashboard](https://zippto-night-owl-pallavi.streamlit.app/)
 
 ## Files
 - `sql/01_clean.sql` cleaning, `sql/02_questions.sql` the 12 questions
